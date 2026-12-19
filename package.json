@@ -1,0 +1,18 @@
+{
+  "name": "sam-ai",
+  "version": "1.0.0",
+  "description": "Sam - Expandable AI Discord Assistant",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "openai": "^5.0.0",
+    "dotenv": "^16.5.0"
+  }
+}
