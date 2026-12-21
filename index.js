@@ -71,8 +71,10 @@ client.on(Events.GuildMemberAdd, async member => {
 });
 
 client.on(Events.Error, error => {
-  console.error('Discord error:', 
-                client.login(process.env.DISCORD_TOKEN).catch((error) => {
+  console.error('Discord error:', error.name);
+});
+
+client.login(process.env.DISCORD_TOKEN).catch(error => {
   console.error('Discord login failed:', error.name, error.code ?? 'no code', error.status ?? 'no status');
   process.exit(1);
 });
